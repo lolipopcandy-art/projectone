@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>javascript_h2</title>
+</head>
+<body>
+<script>
+  var masukan = window.prompt("Masukkan bilangan bulat:");
+
+  if (masukan != null) {
+    var angka = Number(masukan);
+    if (masukan.trim() == "" || Number.isNaN(angka)) {
+      window.alert("Input bukan angka!");
+    } else if (!Number.isInteger(angka)) {
+      window.alert("Masukan bilangan bulat.");
+    } else if (angka % 2 == 0) {
+      window.alert("Bilangan genap.");
+    } else {
+      window.alert("Bilangan ganjil.");
+    }
+  }
+</script>
+</body>
+</html>

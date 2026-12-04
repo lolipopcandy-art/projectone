@@ -65,9 +65,8 @@ nav ul li a {
     display: inline-block;
 }
 /* hover disini berfungsi agar  saat cursor diarahkan maka akan timbul warna backgroundnya. */
-nav ul li a:hover,
-nav ul li a.active {
-    background-color: #871749;
+nav ul li a:hover {
+    background-color: #f6f206;
     color: #FFFFFF;
 }
 
@@ -253,6 +252,21 @@ nav ul li a.active {
     border: none;
     cursor: pointer;
 }
+
+.tombol2 {
+    display: inline-block;
+    background-color: #fff700;
+    color: #000000;
+    text-decoration: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+}
+
+
 
 .back-link {
     color: #ed287a;
