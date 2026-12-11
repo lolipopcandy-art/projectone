@@ -7,31 +7,28 @@
     function acknowledge(file_handle) {
       var size = file_handle.size;
       var fname = file_handle.name;
-      var message = "you have chosen the file '" +
-      fname + "'. this appears to be a recognizable image, totaling " + size + " bytes in size.";
+      var message = "you have chosen the file '" + fname + "'. this appears to be a recognizable image, totaling " + size + " bytes in size.";
       alert(message);
     }
     function complain(fname) {
-      var message = "the file named '" +
-      fname + "'. does not appear to have an acceptable extension.";
+      var message = "the file named '" + fname + "'. does not appear to have an acceptable extension.";
       alert(message);
     }
     function handle_file_selection(item) {
-      varf = item.files[0];
+      var f = item.files[0];
       var fname = f.name;
-      var last_index = fname.lastIndexOf(".");
+      var last_index = fname.lastIndexOf('.');
       if (last_index == -1) {
         complain(fname);
         return;
       }
       var ext = fname.substr(last_index + 1);
-      if (ext.toLowerCase() in {'gif': ''
-, 'jpg': '', 'jpeg': '', 'png': '', 'tif':''}) {
-      acknowledge(f);
-    } else {
-      complain(fname);
+      if (ext.toLowerCase() in {'gif': '', 'jpg': '', 'jpeg': '', 'png': '', 'tif':''}) {
+        acknowledge(f);
+      } else {
+        complain(fname);
+      }
     }
-}
   </script>
 </head>
 <body>
